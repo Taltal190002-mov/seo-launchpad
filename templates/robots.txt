@@ -1,0 +1,31 @@
+# robots.txt template — replace [DOMAIN] with the actual domain.
+
+# Default: allow all reputable crawlers, block private routes.
+User-agent: *
+Disallow: /admin/
+Disallow: /admin
+Disallow: /api/admin/
+Disallow: /dashboard/
+Disallow: /_next/
+Allow: /api/settings
+Allow: /api/availability
+
+# Image bots — explicit allow for image SEO.
+User-agent: Googlebot-Image
+Allow: /images/
+Allow: /icon.png
+Allow: /apple-icon.png
+Disallow: /admin/
+
+# Optional: block AI scrapers if you don't want LLM ingestion.
+# Uncomment to opt out.
+# User-agent: GPTBot
+# Disallow: /
+# User-agent: Google-Extended
+# Disallow: /
+# User-agent: ClaudeBot
+# Disallow: /
+# User-agent: PerplexityBot
+# Disallow: /
+
+Sitemap: https://[DOMAIN]/sitemap.xml

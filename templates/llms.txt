@@ -1,0 +1,25 @@
+# Brand Name
+
+> One-paragraph summary of what this brand/site does. Keep it 1-3 sentences.
+> Mention: business type, what it sells/offers, the city/region (if local),
+> and the brand's main differentiator. AI engines read this first.
+
+## Key pages
+- [Homepage](https://example.com/): What the brand is and what it offers
+- [Services / Products](https://example.com/services): Full catalog with prices
+- [About](https://example.com/about): Story, team, credentials, why us
+- [Contact](https://example.com/contact): Address, phone, hours, contact form
+
+## Service-specific pages (for local businesses)
+- [Service A in City](https://example.com/services/a): What it is, who it's for, pricing
+- [Service B in City](https://example.com/services/b): What it is, who it's for, pricing
+
+## Articles / Resources (if you have a blog or guide)
+- [Article Title 1](https://example.com/blog/article-1): What this article teaches
+- [Article Title 2](https://example.com/blog/article-2): What this article teaches
+
+## Optional
+(Section heading "Optional" tells AI engines these links can be SKIPPED if context is short.)
+- [Privacy Policy](https://example.com/privacy)
+- [Terms of Service](https://example.com/terms)
+- [Accessibility Statement](https://example.com/accessibility)
